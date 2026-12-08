@@ -29,3 +29,10 @@ A free subdomain is usually provided by these services. A custom domain generall
 ## Important
 The enquiry form opens the visitor's default email app; it does not store submissions. For a working online form that stores or forwards enquiries, connect a form service or a backend.
 Freelance marketplaces have their own age, identity and payment rules. Check the current rules and use an account only when eligible; do not misstate age or identity.
+
+
+UPDATE NOTES
+- WhatsApp enquiry is connected to +91 88583 03450.
+- Service cards include quick-select buttons.
+- Google Maps location button uses the exact map link supplied by the site owner.
+- Refreshed navy, violet and mint visual theme.
